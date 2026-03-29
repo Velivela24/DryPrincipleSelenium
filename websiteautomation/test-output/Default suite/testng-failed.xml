@@ -3,11 +3,12 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="websitetest.JSAlerts">
+      <class name="websitetest.JSAlertsDryPrinciple">
         <methods>
+          <include name="preReq"/>
           <include name="clickJsPromptTest"/>
         </methods>
-      </class> <!-- websitetest.JSAlerts -->
+      </class> <!-- websitetest.JSAlertsDryPrinciple -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->
