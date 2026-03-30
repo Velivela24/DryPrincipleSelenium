@@ -16,7 +16,7 @@ public class Base {
 	public void preReq()
 	{
 		System.out.println("I am in Before Method");
-		WebDriver driver = new ChromeDriver();
+		driver = new ChromeDriver();
 		wait = new WebDriverWait(driver, Duration.ofSeconds(10));
 		driver.navigate().to("https://the-internet.herokuapp.com/javascript_alerts");
 	}

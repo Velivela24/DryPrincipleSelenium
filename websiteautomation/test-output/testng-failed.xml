@@ -6,7 +6,10 @@
       <class name="websitetest.JSAlertsDryPrinciple">
         <methods>
           <include name="preReq"/>
+          <include name="tearDown"/>
           <include name="clickJsPromptTest"/>
+          <include name="testWait"/>
+          <include name="ClickJsConfirmTest"/>
         </methods>
       </class> <!-- websitetest.JSAlertsDryPrinciple -->
     </classes>

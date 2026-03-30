@@ -31,7 +31,6 @@ public class JSAlertsDryPrinciple extends Base {
 	}
 
 	@Test
-
 	public void ClickJsConfirmTest() {
 
 	
